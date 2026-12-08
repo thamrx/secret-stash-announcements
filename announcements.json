@@ -1,7 +1,7 @@
 {
  "format": "secret-stash-announcements",
  "version": 1,
- "announcements_at": 1796765786332,
+ "announcements_at": 1796769301680,
  "announcements": [
   {
    "id": "j1gh11g0l20xf08",
@@ -23,6 +23,15 @@
    "body": "# It works\nThis message reached Secret Stash **while it was open**, without a restart.",
    "kind": "once",
    "published": "2026-12-08T21:36:26Z",
+   "test": true
+  },
+  {
+   "id": "asbdrag9ggp20u8",
+   "rev": 1,
+   "title": "A second message at the same time",
+   "body": "With two messages waiting, the corner says **2 of 2** here.",
+   "kind": "once",
+   "published": "2026-12-08T22:35:01Z",
    "test": true
   }
  ]
