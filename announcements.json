@@ -1,0 +1,20 @@
+{
+ "format": "secret-stash-announcements",
+ "version": 1,
+ "announcements_at": 1796764427021,
+ "announcements": [
+  {
+   "id": "j1gh11g0l20xf08",
+   "rev": 1,
+   "title": "Test message for the test app",
+   "body": "This is a **test** of announcements. Only Secret Stash Test shows it.\n\n- Scan the code to join the Discord",
+   "kind": "repeat",
+   "link": {
+    "url": "https://discord.gg/nTaBBzRdVD",
+    "title": "Secret Stash on Discord"
+   },
+   "published": "2026-12-08T21:13:47Z",
+   "test": true
+  }
+ ]
+}
