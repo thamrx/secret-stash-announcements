@@ -1,7 +1,7 @@
 {
  "format": "secret-stash-announcements",
  "version": 1,
- "announcements_at": 1796764427021,
+ "announcements_at": 1796765786332,
  "announcements": [
   {
    "id": "j1gh11g0l20xf08",
@@ -14,6 +14,15 @@
     "title": "Secret Stash on Discord"
    },
    "published": "2026-12-08T21:13:47Z",
+   "test": true
+  },
+  {
+   "id": "tadf4yu9htstsoa",
+   "rev": 1,
+   "title": "A message while the app is open",
+   "body": "# It works\nThis message reached Secret Stash **while it was open**, without a restart.",
+   "kind": "once",
+   "published": "2026-12-08T21:36:26Z",
    "test": true
   }
  ]
