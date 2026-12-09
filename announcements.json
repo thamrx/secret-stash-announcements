@@ -2,37 +2,5 @@
  "format": "secret-stash-announcements",
  "version": 1,
  "announcements_at": 1796772101862,
- "announcements": [
-  {
-   "id": "tadf4yu9htstsoa",
-   "rev": 1,
-   "title": "A message while the app is open",
-   "body": "# It works\nThis message reached Secret Stash **while it was open**, without a restart.",
-   "kind": "once",
-   "published": "2026-12-08T21:36:26Z",
-   "test": true
-  },
-  {
-   "id": "asbdrag9ggp20u8",
-   "rev": 1,
-   "title": "A second message at the same time",
-   "body": "With two messages waiting, the corner says **2 of 2** here.",
-   "kind": "once",
-   "published": "2026-12-08T22:35:01Z",
-   "test": true
-  },
-  {
-   "id": "kuhnr54oyq0qvc6",
-   "rev": 1,
-   "title": "SuperPSX catalog temporarily paused",
-   "body": "SuperPSX reached out about revenue they lose when downloads go through Secret Stash. I decided to pause the catalog while we talk through a solution.\n\nIf you have questions or feedback about the pause, please bring them to me in the Secret Stash Discord and keep the conversation respectful. Thanks for your patience!",
-   "kind": "repeat",
-   "link": {
-    "url": "https://discord.gg/p4YCkzNX9",
-    "title": "Secret Stash on Discord"
-   },
-   "published": "2026-12-08T23:00:52Z",
-   "test": true
-  }
- ]
+ "announcements": []
 }
