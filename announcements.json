@@ -1,13 +1,13 @@
 {
  "format": "secret-stash-announcements",
  "version": 1,
- "announcements_at": 1796775252957,
+ "announcements_at": 1796804349766,
  "announcements": [
   {
    "id": "kuhnr54oyq0qvc6",
    "rev": 1,
    "title": "SuperPSX catalog temporarily paused",
-   "body": "SuperPSX reached out about revenue they lose when downloads go through Secret Stash. I decided to pause the catalog while we talk through a solution.\n\nIf you have questions or feedback about the pause, please bring them to me in the Secret Stash Discord and keep the conversation respectful. Thanks for your patience!",
+   "body": "SuperPSX reached out because direct downloads through Secret Stash bypass their website ads, which help cover hosting costs and keep their files online. We’ve agreed to temporarily pause the catalog while we explore a solution that works for both of us.\n\nIf you have questions or feedback about the pause, please bring them to me in the Secret Stash Discord and keep the conversation respectful. Thanks for your patience!",
    "kind": "repeat",
    "link": {
     "url": "https://discord.gg/p4YCkzNX9",
