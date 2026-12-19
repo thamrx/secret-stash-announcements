@@ -1,19 +1,6 @@
 {
  "format": "secret-stash-announcements",
  "version": 1,
- "announcements_at": 1797720199812,
- "announcements": [
-  {
-   "id": "5wzylvsttn3py95",
-   "rev": 2,
-   "title": "Like Secret Stash?",
-   "body": "I build Secret Stash on my own, in my free time. If you like using it, a small donation helps me keep going. Scan the code with your phone.\n\n# Curtiu o Secret Stash?\nEu faço o Secret Stash sozinho, no meu tempo livre. Se você gosta de usar, uma pequena doação me ajuda a continuar. Escaneie o código com o celular.",
-   "kind": "repeat",
-   "link": {
-    "url": "https://github.com/sponsors/thamrx",
-    "title": "Support Secret Stash"
-   },
-   "published": "2026-12-19T00:48:37Z"
-  }
- ]
+ "announcements_at": 1797720738744,
+ "announcements": []
 }
