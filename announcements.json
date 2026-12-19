@@ -1,6 +1,15 @@
 {
  "format": "secret-stash-announcements",
  "version": 1,
- "announcements_at": 1797720738744,
- "announcements": []
+ "announcements_at": 1797721075682,
+ "announcements": [
+  {
+   "id": "0nbplpv198l48dh",
+   "rev": 2,
+   "title": "Secret Stash has ended",
+   "body": "I've decided to stop working on Secret Stash, effective today.\n\nThe installer, releases and catalogs are no longer available. Secret Stash will not get any more updates.\n\nThanks to everyone who helped test the beta. Take care..",
+   "kind": "once",
+   "published": "2026-12-19T22:43:19Z"
+  }
+ ]
 }
